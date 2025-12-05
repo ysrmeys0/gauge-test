@@ -1,0 +1,82 @@
+[
+  {
+    "key": "btn_PopupAccept",
+    "value": "onetrust-accept-btn-handler",
+    "type": "id"
+  },
+  {
+    "key": "Trigger_SignUp",
+    "value": "myAccount",
+    "type": "id"
+  },
+  {
+    "key": "btn_SignIn",
+    "value": "login",
+    "type": "id"
+  },
+  {
+    "key": "search_container_click",
+    "value": "div[role='search']",
+    "type": "css"
+  },
+  {
+    "key": "search_input_write",
+    "value": "//input[@placeholder='Ürün, kategori veya marka ara']",
+    "type": "xpath"
+  },
+  {
+    "key": "btn_FirstPc",
+    "value": "i0",
+    "type": "id"
+  },
+  {
+    "key": "btn_AddToCart",
+    "value": "[data-test-id='addToCart']",
+    "type": "css"
+  },
+  {
+    "key": "btn_GoToCart",
+    "value": "//*[contains(text(), 'Sepete git')]",
+    "type": "xpath"
+  },
+  {
+    "key": "btn_Complete",
+    "value": "continue_step_btn",
+    "type": "id"
+  },
+  {
+    "key": "input_LoginEmail",
+    "value": "txtUserName",
+    "type": "id"
+  },
+  {
+    "key": "input_LoginPassword",
+    "value": "txtPassword",
+    "type": "id"
+  },
+  {
+    "key": "btn_Login",
+    "value": "btnLogin",
+    "type": "id"
+  },
+  {
+    "key": "txt_Title",
+    "value": "//h1[@class='searchResultSummaryNewDesign-CMkgzAdtKhPA61eHquT8']",
+    "type": "xpath"
+  },
+  {
+    "key": "txt_FirstProductName",
+    "value": "#i0 h2",
+    "type": "css"
+  },
+  {
+    "key": "txt_ProductDetailTitle",
+    "value": "h1[data-test-id='title']",
+    "type": "css"
+  },
+  {
+    "key": "txt_MyCart",
+    "value": "//h1[contains(text(), 'Sepetim')]",
+    "type": "xpath"
+  }
+]

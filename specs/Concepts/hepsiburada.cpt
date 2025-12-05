@@ -1,0 +1,42 @@
+# Tarayıcıdan <url> adresine gidilir
+* <url> adresine git
+
+# <text> adresine gidildiği doğrulanır
+* URL <text> değerini içeriyor mu doğrula
+
+# Anasayfa bilgilendirme popup'ı kapatılır
+* "btn_PopupAccept" elementi varsa tıkla
+
+# Arama çubuğunda <urun> aratılır
+* "search_container_click" elementine tıkla
+* "search_input_write" elementine <urun> yaz ve enter'a bas
+
+# Arama sonuç sayfasının <urun> için açıldığı doğrulanır
+* "txt_Title" elementinin içeriği <urun> değerini içeriyor mu kontrol et
+
+# Listelenen sonuçlardan ilk ürüne tıklanır
+* "txt_FirstProductName" elementinin ismini kaydet
+* "btn_FirstPc" elementine tıkla
+* Yeni sekmeye geç
+
+# Seçilen ürünün detay sayfasının açıldığı doğrulanır
+* "txt_ProductDetailTitle" elementinin ismi tempTitle ile aynı mı doğrulanır
+
+# Ürün detay sayfasından sepete eklenir
+* "btn_AddToCart" elementine tıkla
+
+# PopUp ekranından sepete gidilir
+* "btn_GoToCart" elementine tıkla
+
+# <text> ekranının görüntülendiği doğrulanır
+* "txt_MyCart" elementinin içeriği <text> değerini içeriyor mu kontrol et
+
+# Alışveriş tamamlanır
+* "btn_Complete" elementine tıkla
+
+# Giriş ekranında <emailKey> ve <passwordKey> bilgileri doldurulur
+* "input_LoginEmail" elementine <emailKey> yaz
+* "input_LoginPassword" elementine <passwordKey> yaz
+
+# Giriş yapılır
+* "btn_Login" elementine tıkla
